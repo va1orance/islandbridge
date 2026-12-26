@@ -12,4 +12,4 @@ Notification Access permits reading sensitive notification content. Approve it o
 
 Use a protected release signing identity, review the exact source revision, test device policy and lock screen behavior, and stage updates with rollback planning. The local development certificate is unsuitable for organizational distribution. This project has no independent security certification.
 
-Report concerns privately via the maintainer contact on [GitHub](https://github.com/va1orance). Do not attach unredacted notifications, keys, logs, photos or device identifiers to public issues.
+Report concerns privately through [GitHub private reporting](https://github.com/va1orance/islandbridge/security/advisories/new). Do not attach unredacted notifications, keys, logs, photos or device identifiers to public issues.
